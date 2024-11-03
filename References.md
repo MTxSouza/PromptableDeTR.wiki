@@ -2,3 +2,5 @@
 2. [Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection](https://arxiv.org/pdf/2303.05499)
 3. [End-to-End Object Detection with Transformers](https://arxiv.org/pdf/2005.12872)
 4. [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/pdf/2103.00020)
+5. [DETRs with Collaborative Hybrid Assignments Training](https://arxiv.org/pdf/2211.12860)
+6. [DEFORMABLE DETR: DEFORMABLE TRANSFORMERS FOR END-TO-END OBJECT DETECTION](https://arxiv.org/pdf/2010.04159)
