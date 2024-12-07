@@ -4,3 +4,4 @@
 4. [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/pdf/2103.00020)
 5. [DETRs with Collaborative Hybrid Assignments Training](https://arxiv.org/pdf/2211.12860)
 6. [DEFORMABLE DETR: DEFORMABLE TRANSFORMERS FOR END-TO-END OBJECT DETECTION](https://arxiv.org/pdf/2010.04159)
+7. [PaliGemma 2: A Family of Versatile VLMs for Transfer](https://arxiv.org/pdf/2412.03555)
