@@ -7,3 +7,5 @@
 7. [PaliGemma 2: A Family of Versatile VLMs for Transfer](https://arxiv.org/pdf/2412.03555)
 8. [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805)
 9. [MobileBERT: a Compact Task-Agnostic BERT for Resource-Limited Devices](https://arxiv.org/pdf/2004.02984)
+10. [Searching for MobileNetV3](https://arxiv.org/pdf/1905.02244)
+11. [MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications](https://arxiv.org/pdf/1704.04861)
