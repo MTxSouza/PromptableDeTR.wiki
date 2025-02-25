@@ -1,2 +1,2 @@
 # PromptableDeTR
-![PromptableDeTR](https://github.com/user-attachments/assets/f89abd66-54ee-4ad1-951b-63ad4becbb97)
+![PromptableDeTR](https://github.com/user-attachments/assets/90df351d-6cd0-4fa7-8dd3-2c741a862116)
