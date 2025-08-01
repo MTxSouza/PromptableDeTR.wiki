@@ -20,3 +20,4 @@
 20. [Attention Is All You Need](https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf)
 21. [YOLO-World: Real-Time Open-Vocabulary Object Detection](https://arxiv.org/pdf/2401.17270)
 22. [Efficient Decoder-free Object Detection with Transformers](https://arxiv.org/pdf/2206.06829)
+23. [Evaluating Large-Vocabulary Object Detectors: The Devil is in the Details](https://arxiv.org/pdf/2102.01066)
