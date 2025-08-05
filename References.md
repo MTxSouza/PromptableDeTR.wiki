@@ -21,3 +21,4 @@
 21. [YOLO-World: Real-Time Open-Vocabulary Object Detection](https://arxiv.org/pdf/2401.17270)
 22. [Efficient Decoder-free Object Detection with Transformers](https://arxiv.org/pdf/2206.06829)
 23. [Evaluating Large-Vocabulary Object Detectors: The Devil is in the Details](https://arxiv.org/pdf/2102.01066)
+24. [Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models](https://arxiv.org/pdf/2409.17146)
